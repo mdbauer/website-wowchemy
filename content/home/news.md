@@ -15,9 +15,17 @@ design:
   
 ---
 
-#### New SF Fed Economic Letter 
+#### 3rd Annual Conference on Macro-Finance Research
 
-Our new *Economic Letter* on [Fed Communications and Inflation Expectations](https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/03/fed-communications-and-inflation-expectations/), published on March 31, 2026, documents the effects of FOMC policy surprises on TIPS breakeven inflation rates. Surprises from both FOMC statements and post-meeting press conferences have pronounced negative effects on these market-based inflation expectations, consistent with (i) conventional monetary transmission and (ii) signals about the Fed's policy reaction function. The analysis uses the data from the USMPD (see below) and is is based on my paper with Acosta, Ajello, Loria and Miranda-Agrippino on [Financial Market Effects of FOMC Communication: Evidence from a New Event-Study Database](https://www.frbsf.org/research-and-insights/publications/working-papers/2025/12/financial-market-effects-of-fomc-communication-evidence-from-a-new-event-study-database/).
+The [3rd Annual Conference on Macro-Finance Research](https://www.frbsf.org/news-and-media/events/conferences/2026/10/conference-on-macro-finance-research-2026/) takes place at the San Francisco Fed on October 9, 2026. Sessions cover financial markets, banking and deposits, Treasury market resilience, and monetary policy. Jeremy Stein gives the academic keynote and Amir Yaron, Governor of the Bank of Israel, the policy keynote, and the program includes the Janet Yellen Award for Monetary Research. I organize the conference together with Thomas Mertens and Pascal Paul.
+
+#### New Working Paper on Risk Appetite
+
+[Risk Appetite and Monetary Transmission](/publication/risk-appetite), with Maik Schmeling and Andreas Schrimpf, constructs a new high-frequency measure of risk appetite shifts around FOMC announcements and uses it alongside conventional interest-rate surprises as an external instrument in proxy SVARs. Monetary transmission appears to work primarily through risk appetite and risk asset prices, and estimates based on interest-rate surprises alone miss most of these effects.
+
+#### SF Fed Economic Letter on Fed Communications
+
+Our *Economic Letter* on [Fed Communications and Inflation Expectations](https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/03/fed-communications-and-inflation-expectations/) documents the effects of FOMC policy surprises on TIPS breakeven inflation rates. Surprises from both FOMC statements and post-meeting press conferences have pronounced negative effects on these market-based inflation expectations, consistent with (i) conventional monetary transmission and (ii) signals about the Fed's policy reaction function. The analysis uses the USMPD data described below and builds on my paper with Acosta, Ajello, Loria and Miranda-Agrippino on [Financial Market Effects of FOMC Communication](/publication/fed-mps).
 
 #### U.S. Monetary Policy Event-Study Database
 

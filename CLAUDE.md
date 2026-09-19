@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is the **legacy** version of the website, using Wowchemy/Academic theme (v5.7.1). It is being migrated to a new version based on HugoBlox Academic, located at `~/Documents/website-hugoblox`. This repo remains the live deployed site at michaeldbauer.com for now.
 
+## Open Items
+
+- **Finish the migration**: update and finalize the new HugoBlox site (`~/Documents/website-hugoblox`) and complete the switch away from this legacy Wowchemy site.
+
 ## Build and Development Commands
 
 This site requires Hugo v0.108.0 (max ~v0.122). The system Hugo (v0.156.0) is too new and will not work. Use the standalone `hugo-old.exe` binary in `~/bin/` instead.
@@ -71,7 +75,7 @@ content/publication/{slug}/
 Publication frontmatter fields:
 - `publication_types`: `"2"` = journal articles (peer-reviewed), `"3"` = working papers
 - `featured: true/false` — highlights key papers
-- `links`: array of `{name, url}` objects. Common link names: "Article", "PDF", "Working Paper", "Online Appendix", "Code & Data", "FRBSF Working Paper", "SSRN Working Paper"
+- `links`: array of `{name, url}` objects. Common link names: "Article", "PDF", "Online Appendix", "Code & Data", "FRBSF WP", "SSRN Working Paper". Note: FRBSF-hosted working paper links are labeled "FRBSF WP" (normalized across all publications); generic "Working Paper" is used only for non-FRBSF local PDFs (e.g. sdr, cpc).
 - PDFs and data stored in `/static/files/` and referenced as `files/filename.ext`
 - Two frontmatter formats exist: newer files use YAML (`---`), some older files use TOML (`+++`)
 

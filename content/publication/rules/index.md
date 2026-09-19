@@ -20,7 +20,7 @@ links:
 - name: PDF
   url: "files/bps_rules.pdf"
 - name: FRBSF WP
-  url: "https://www.frbsf.org/economic-research/publications/working-papers/2023/31/"
+  url: "https://www.frbsf.org/research-and-insights/publications/working-papers/2023/10/perceptions-about-monetary-policy/"
 - name: CEPR Discussion Paper
   url: "https://cepr.org/publications/dp17758"
 - name: Code & Data

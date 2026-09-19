@@ -24,7 +24,7 @@ selected = false
 links = [{name = "Article", url = "http://onlinelibrary.wiley.com/doi/10.1111/jmcb.12338/full"},
 {name = "FRBSF WP", url = "https://www.frbsf.org/economic-research/publications/working-papers/wp2013-18.pdf"},
 {name = "Code & Data", url = "/files/bauer_rudebusch_zlb_replication.zip"},
-{name = "Shadow Rates", url = "https://www.frbsf.org/economic-research/economists/shadow_rates.csv"}]
+{name = "Shadow Rates", url = "https://www.frbsf.org/wp-content/uploads/shadow_rates.csv"}]
 
 # Does this page contain LaTeX math? (true/false)
 math = false

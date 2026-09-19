@@ -3,7 +3,7 @@
 
 title: "Risk Appetite and Monetary Transmission"
 authors: ["Michael Bauer", "Maik Schmeling", "Andreas Schrimpf"]
-date: 2026-07-14
+date: 2026-09-18
 featured: true
 publication_types: ["3"]
 
@@ -11,11 +11,11 @@ publication_types: ["3"]
 publication: "Working Paper"
 
 # Abstract and optional shortened version.
-abstract: "We construct a new high-frequency measure of changes in risk appetite around Federal Open Market Committee (FOMC) meetings. Fed policy actions and communication have substantial effects on risk appetite, consistent with the literature on the risk-taking channel of monetary policy. Most of the variation in asset prices and risk appetite is unexplained by conventional interest-rate surprises, which points to an important role of risk appetite in monetary transmission. Proxy SVARs with two separately-instrumented monetary policy shocks---a risk-free rate shock and a risk appetite shock---show the empirical importance of this channel. Risk appetite shocks have large, significant, and theory-consistent effects on inflation, output and employment. By contrast, the effects of risk-free rate shocks become insignificant or switch signs as soon as a risk-appetite shock is included in the VAR setup. Our evidence suggests that monetary transmission works primarily through risk asset prices and risk appetite. Standard estimation of monetary transmission based solely on interest-rate surprises misses most of these effects for two main reasons: First, the impact of interest-rate policy on asset prices is time-varying and state-dependent. Second, central bank communication can affect risk appetite and asset prices in ways that go beyond changes in the expected policy path."
+abstract: "We construct a new high-frequency measure of risk appetite shifts around Federal Open Market Committee (FOMC) meetings, the common component of changes in risk-sensitive indicators. Fed policy actions and communication have substantial effects on risk appetite. Interest-rate surprises explain only about one-fifth of the variation in risk appetite, so most policy-induced changes in risk asset prices are orthogonal to the expected rate path. We therefore use both surprises as external instruments in a proxy SVAR with two separately identified shocks. Risk appetite shocks have large and persistent contractionary effects, lowering output and prices while raising unemployment. By contrast, the effects of risk-free rate shocks tend to be small and imprecisely estimated, and some have puzzling signs. Monetary transmission appears to operate primarily through risk appetite and risk asset prices. Estimates relying on interest-rate surprises alone miss most of these effects, for two reasons: the link from interest rates to risk appetite is state-dependent, and Fed communication moves it independently of the expected rate path."
 
 links: 
-- name: "PDF coming soon"
-  url: "publication/risk-appetite"
-
+- name: "PDF"
+  url: "/files/bss_risk_appetite.pdf"
+- name: "FRBSF WP"
+  url: "https://www.frbsf.org/research-and-insights/publications/working-papers/2026/09/risk-appetite-and-monetary-transmission/"
 ---
-

@@ -21,7 +21,7 @@ links:
   url: "https://www.journals.uchicago.edu/doi/10.1086/723574"
 - name: PDF
   url: "files/mps.pdf"
-- name: Conference Webseite
+- name: Conference Website
   url: "https://www.nber.org/conferences/37th-annual-conference-macroeconomics-2022"
 - name: Updated Monetary Policy Surprises
   url: "https://www.frbsf.org/research-and-insights/data-and-indicators/monetary-policy-surprises/"

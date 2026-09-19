@@ -49,7 +49,7 @@ Welcome to my website! I am a research economist focusing on monetary economics,
 - Lecturer at [UC Berkeley, Haas School of Business](https://haas.berkeley.edu/)
 - Associate Editor at the Journal of Business & Economic Statistics, the Journal of Financial Econometrics, and the Journal of Monetary Economics
 - Research Fellow at [CEPR](https://cepr.org/), [CESifo](https://www.cesifo.org/en), and the
-[IMFS](https://www.imfs-frankfurt.de/en.html)
+[IMFS](https://www.imfs-frankfurt.de/en)
 - Senior Research Fellow at the [University of Hamburg](https://www.uni-hamburg.de)
 
 My research studies the role of financial markets for the macroeconomy, monetary policy, and the green transition. I am particularly interested in the effects of monetary policy on the yield curve and asset prices---including monetary policy surprises, forward guidance, communication, quantitative easing, and risks to the outlook. I also work on climate economics and climate finance, including the pricing of climate risks.
