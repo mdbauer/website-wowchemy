@@ -4,20 +4,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Migration Notice
 
-This is the **legacy** version of the website, using Wowchemy/Academic theme (v5.7.1). It is being migrated to a new version based on HugoBlox Academic, located at `~/Documents/website-hugoblox`. This repo remains the live deployed site at michaeldbauer.com for now.
+This is the **legacy** version of the website, using Wowchemy/Academic theme (v5.7.1). A migration to HugoBlox Academic is in progress at `~/Documents/website-hugoblox`, but it is not a done deal whether to use HugoBlox; plain Hugo is an option. This repo remains the live deployed site at michaeldbauer.com for now.
 
 ## Open Items
 
-- **Finish the migration**: update and finalize the new HugoBlox site (`~/Documents/website-hugoblox`) and complete the switch away from this legacy Wowchemy site.
-- **Site review items**: `site_review.md` lists unresolved findings from the Dec 2026 audit (dates, name normalization, link labels, old URLs, writing rewrites). Many also apply to the HugoBlox site.
+- **Finish the migration**: decide between HugoBlox (`~/Documents/website-hugoblox`) and plain Hugo, then complete the switch away from this legacy Wowchemy site.
+- **Site review items**: `site_review.md` lists unresolved findings from the Dec 1, 2026 audit (publication metadata and `publication:` field consistency, orphaned files and content gaps, old URLs and stale publisher links, writing rewrites, design items deferred to the migration). Many also apply to the HugoBlox site.
 
 ## Build and Development Commands
 
 This site requires Hugo v0.108.0 (max ~v0.122). The system Hugo (v0.156.0) is too new and will not work. Use the standalone `hugo-old.exe` binary in `~/bin/` instead.
 
 ```bash
-# Local development server
-hugo-old.exe server
+# Local development server (always use --poll; see note below)
+hugo-old.exe server --poll 700ms
 
 # Build for production
 hugo-old.exe --gc --minify
@@ -25,6 +25,8 @@ hugo-old.exe --gc --minify
 # Build with draft/future content
 hugo-old.exe --gc --minify --buildFuture
 ```
+
+Without `--poll`, the dev server breaks the homepage whenever a file in `content/home/` is saved atomically (write temp file, rename over original), which Emacs, `sed -i`, and Claude's Write tool all do: the log shows "Hugo cannot find a Widget Page at /home/index.md" and all homepage sections vanish until restart. `--disableFastRender` does not help; the polling watcher does (tested Dec 2026).
 
 ## Hosting and Deployment
 
@@ -85,7 +87,7 @@ Publication frontmatter fields:
 |--------|------|--------|-------------|
 | 20 | about.md | about | Author profile card |
 | 25 | news.md | blank | Short, current announcements only (no paper or evergreen items) |
-| 30 | currentwork.md | blank | Current research projects |
+| 30 | currentwork.md | blank | Working papers only, newest first (see below) |
 | 40 | data.md | blank | Links to the FRBSF data pages based on my research |
 | 100 | seminars.md | blank | Seminar series links |
 | 200 | disclaimer.md | blank | Views disclaimer |
@@ -133,6 +135,8 @@ Defined in `config/_default/menus.yaml`:
 
 **Updating homepage content:**
 Edit the relevant widget file in `content/home/` (e.g., `news.md` for announcements, `currentwork.md` for research projects).
+
+**Current Work and CV working papers:** list working papers only (no work in progress; that stays on the Research page and CV), sorted by date of the current version, newest first, with R&R status shown on the entry rather than sorted first. On the homepage, every entry ends with a date line; add a flag ("*New paper*, Month YYYY" or "*New version*, Month YYYY"; only the flag word is italic, dates stay upright) for roughly two months, then keep just the date. The CV uses the same order, with dates but no flags.
 
 **Adding a menu item:**
 Add an entry to `config/_default/menus.yaml` under `main:` with `name`, `url`, and `weight`.

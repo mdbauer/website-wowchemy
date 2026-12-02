@@ -52,7 +52,6 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
   - The bio field and intro list 3 fields; interests list 4 (asset pricing). Drop "Welcome to my website!".
   - Line 55: "role of financial markets for" → "in"; consider mentioning risk appetite.
   - Associate editor line: italicize journal names.
-- **Homepage "Current Work"** duplicates the research page's "Work in Progress"; keep only the linked working papers plus a pointer to /research/.
 - **Seminars:** the Macro-Finance Workshop heading says "SF Fed", the link says "CMR"; "please refer to" → "More events:".
 - **Disclaimer:** use the standard wording "The views expressed on this website are my own and do not necessarily reflect those of…".
 - **Teaching:** "2nd year" → "second-year", "together" appears twice, missing comma; "University of Hamburg" vs "Universität Hamburg"; season capitalization.
@@ -63,7 +62,7 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 - **framework-uncertainty abstract** has two em-dash pairs in one paragraph.
 - **Research page description** is "Michael Bauer's Research" (`content/research/index.md:3`).
 
-## Design (can wait for the HugoBlox migration)
+## Design (can wait for the migration)
 
 - **Research page order:** Work in Progress (weight 10) sits above Working Papers and Publications. Suggest Working Papers 10, Publications 20, WIP 30.
 - **Line length:** `custom.scss` sets `.container {max-width: 90%}`, which gives very long lines on wide screens. Use `min(90%, 1200px)`.

@@ -15,21 +15,28 @@ design:
   
 ---
 
-**[Financial Market Effects of FOMC Communication: Evidence from a New Event-Study Database](/publication/fed-mps)**   
-with Miguel Acosta, Andrea Ajello, Francesca Loria, and Silvia Miranda-Agrippino   
-Revise-and-resubmit at *Journal of Monetary Economics*   
+<!-- Working papers only, newest first. Flag "New paper"/"New version" for ~2 months, then keep just the date. Work in progress is on the Research page. -->
 
-**[Prices and Monetary Policy: The Role of Financial Constraints](/publication/swedish-firms)**  
-with Alexander Czarnota and Mathias Klein
+**[The Shape of Beliefs: Forecast Skewness and Treasury Bonds](/publication/skewness-abbc)**   
+with Adem Atmaz, Andrea Buffa, and Mikhail Chernov   
+*New paper*, December 2026
+
+**[Prices and Monetary Policy: The Role of Financial Constraints](/publication/swedish-firms)**   
+with Alexander Czarnota and Mathias Klein   
+*New version*, November 2026
 
 **[Risk Appetite and Monetary Transmission](/publication/risk-appetite)**   
-with Maik Schmeling and Andreas Schrimpf
+with Maik Schmeling and Andreas Schrimpf   
+September 2026
 
+**[Financial Market Effects of FOMC Communication: Evidence from a New Event-Study Database](/publication/fed-mps)**   
+with Miguel Acosta, Andrea Ajello, Francesca Loria, and Silvia Miranda-Agrippino   
+Revise-and-resubmit at *Journal of Monetary Economics*, August 2026
+
+<!-- Work in progress (dropped from homepage Dec 2026; listed on Research page)
 **News in Fed Speeches**   
 with Sophia Kazinnik and Daniel Wilson
 
-**Heterogeneity of Beliefs and Treasury Bonds**   
-with Adem Atmaz, Andrea Buffa, and Mikhail Chernov
-
 **Dividend Expectations and Monetary Transmission**   
 with Eric Offner
+-->
