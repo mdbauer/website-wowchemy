@@ -6,9 +6,6 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 
 - **Publication metadata:**
   - `carbon-pricing`: not yet in an issue; consider "*The Econometrics Journal*, forthcoming". Add volume and pages to `cite.bib` once assigned.
-- **Abstracts not yet checked against the published versions.** Publishers block automated access and the abstracts aren't in Crossref, OpenAlex or Semantic Scholar:
-  - bauer-neely (JIMF), cpc (Climate Policy), green (J. Climate Finance), green-mps (EER), robust-bond-risk-premia (RFS), rules-jackson-hole (KC Fed).
-  - Compare by hand. All other published abstracts match the journal versions as of Dec 1, 2026, apart from typography (curly quotes, dashes) and appended JEL codes.
 - **Kansas City Fed Jackson Hole link** (`rules-jackson-hole/index.md:31`, also in the CV) timed out from here; check in a browser.
 
 ## Consistency
