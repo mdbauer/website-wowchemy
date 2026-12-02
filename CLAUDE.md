@@ -84,8 +84,9 @@ Publication frontmatter fields:
 | Weight | File | Widget | Description |
 |--------|------|--------|-------------|
 | 20 | about.md | about | Author profile card |
-| 20 | news.md | blank | News and announcements |
+| 25 | news.md | blank | Short, current announcements only (no paper or evergreen items) |
 | 30 | currentwork.md | blank | Current research projects |
+| 40 | data.md | blank | Links to the FRBSF data pages based on my research |
 | 100 | seminars.md | blank | Seminar series links |
 | 200 | disclaimer.md | blank | Views disclaimer |
 
