@@ -13,7 +13,7 @@ publication = "*Journal of Business and Economic Statistics*"
 publication_short = ""
 
 # Abstract and optional shortened version.
-abstract = "The affine dynamic term structure model (DTSM) is the canonical empirical finance representation of the yield curve. However, the possibility that DTSM estimates may be distorted by small-sample bias has been largely ignored. We show that conventional estimates of DTSM coefficients are indeed severely biased, and this bias results in misleading estimates of expected future short-term interest rates and of long-maturity term premia. We provide a variety of bias-corrected estimates of affine DTSMs, both for maximally-flexible and over-identified specifications. Our estimates imply short rate expectations and term premia that are more plausible from a macro-finance perspective."
+abstract = "The affine dynamic term structure model (DTSM) is the canonical empirical finance representation of the yield curve. However, the possibility that DTSM estimates may be distorted by small-sample bias has been largely ignored. We show that conventional estimates of DTSM coefficients are indeed severely biased, and this bias results in misleading estimates of expected future short-term interest rates and of long-maturity term premia. We provide a variety of bias-corrected estimates of affine DTSMs, for both maximally flexible and overidentified specifications. Our estimates imply interest rate expectations and term premia that are more plausible from a macrofinance perspective."
 abstract_short = ""
 
 # Featured image thumbnail (optional)
