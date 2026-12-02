@@ -24,7 +24,6 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 
 ## Content gaps
 
-- **Spring MBA teaching:** add the Spring MBA course to both `teaching.md` and the CV's teaching section. Course name, school and term are still needed.
 - **Teaching:** the CV lists the SoFiE 2023 Summer School ("Monetary Policy and the Yield Curve", with Rudebusch) and "Topics in Macro-Finance" (Hamburg, Summer 2023). Neither is on `teaching.md`.
 - **Orphaned file:** `trends.pdf` (Falling Stars 2019 version): link or delete.
 - **Orphaned files to delete** (duplicates or superseded):

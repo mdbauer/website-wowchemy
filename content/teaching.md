@@ -9,6 +9,10 @@ design:
     padding: ["0", "0", "0", "0"]  
 ---
 
+### Macroeconomics in the Global Economy, Weekend MBA Course, UC Berkeley, Haas School of Business
+
+In Spring 2027 I am teaching "Macroeconomics in the Global Economy" in the [Weekend MBA program](https://ewmba.haas.berkeley.edu/) at the [Haas School of Business](https://haas.berkeley.edu/).
+
 ### Empirical Asset Pricing, Ph.D. Course, UC Berkeley, Haas School of Business
 
 Together with [Martin Lettau](https://sites.google.com/view/martinlettau/home) I taught the 2nd year
