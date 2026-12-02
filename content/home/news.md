@@ -23,9 +23,9 @@ The [10th Conference on Fixed Income Markets](https://fixed-income-conference.or
 
 [Risk Appetite and Monetary Transmission](/publication/risk-appetite), with Maik Schmeling and Andreas Schrimpf, constructs a new high-frequency measure of risk appetite shifts around FOMC announcements and uses it alongside conventional interest-rate surprises as an external instrument in proxy SVARs. Monetary transmission appears to work primarily through risk appetite and risk asset prices, and estimates based on interest-rate surprises alone miss most of these effects.
 
-#### New Working Paper on Financial Constraints and Prices
+#### Revised Working Paper on Financial Constraints and Prices
 
-[Prices and Monetary Policy: The Role of Financial Constraints](/publication/swedish-firms), with Alexander Czarnota and Mathias Klein of the Riksbank, uses microdata on Swedish firms and high-frequency Riksbank policy surprises. Smaller, financially constrained firms adjust prices significantly less than larger firms after a monetary policy change, which dampens the aggregate inflation response. Constrained firms cut prices less after a tightening to preserve cash flow, at the cost of future market share.
+[Prices and Monetary Policy: The Role of Financial Constraints](/publication/swedish-firms), with Alexander Czarnota and Mathias Klein of the Riksbank, uses microdata on Swedish firms and high-frequency Riksbank policy surprises. Smaller, financially constrained firms adjust prices significantly less than larger firms after a monetary policy change, which dampens the aggregate inflation response. Constrained firms cut prices less after a tightening to preserve cash flow, at the cost of future market share. The substantially revised version (November 2026) also shows that this heterogeneity is more pronounced when financial conditions are tight.
 
 #### U.S. Monetary Policy Event-Study Database
 
