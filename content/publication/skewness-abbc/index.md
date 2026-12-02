@@ -16,4 +16,6 @@ abstract: "We study how asymmetry in the cross-section of investor beliefs affec
 links:
 - name: "PDF"
   url: "/files/skewness-abbc.pdf"
+- name: "SSRN Working Paper"
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778661"
 ---
