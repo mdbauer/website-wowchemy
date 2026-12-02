@@ -15,7 +15,7 @@ In Spring 2027 I am teaching "Macroeconomics in the Global Economy" in the [Week
 
 ### Empirical Asset Pricing, Ph.D. Course, UC Berkeley, Haas School of Business
 
-I taught Part 2 of the second-year Ph.D. course "Empirical Asset Pricing" at the [Haas School of Business](https://haas.berkeley.edu/) in 2018 and 2025. My part covers bond markets, the term structure of interest rates, and macro-finance linkages. Part 1, taught by [Martin Lettau](https://sites.google.com/view/martinlettau/home), covers equity markets.
+I taught Part 2 of the second-year Ph.D. course "Empirical Asset Pricing" at the [Haas School of Business](https://haas.berkeley.edu/) in 2018 and 2025. My part covered bond markets, the term structure of interest rates, and macro-finance linkages. Part 1, taught by [Martin Lettau](https://sites.google.com/view/martinlettau/home), covered equity markets.
 
 {{< icon name="download" pack="fas" >}} [Download syllabus for 2025](/files/Syllabus_PHDBA239FC_Part_2.pdf)  
 {{< icon name="download" pack="fas" >}} [Download syllabus for 2018](/files/PhD239C_Syllabus_Part2_Fall2018.pdf)
