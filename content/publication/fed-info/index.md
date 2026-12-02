@@ -3,7 +3,7 @@ title: 'An Alternative Explanation for the "Fed Information Effect"'
 date: 2023-03-01
 draft: false
 featured: true
-authors: ["Michael D. Bauer", "Eric T. Swanson"]
+authors: ["admin", "Eric T. Swanson"]
 publication_types: ["2"]
 
 # Publication name and optional abbreviated version.

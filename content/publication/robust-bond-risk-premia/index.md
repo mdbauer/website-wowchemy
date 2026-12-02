@@ -1,6 +1,6 @@
 ---
 title: "Robust Bond Risk Premia"
-authors: ["Michael D. Bauer", "James D. Hamilton"]
+authors: ["admin", "James D. Hamilton"]
 date: 2017-09-22
 featured: true
 publication_types: ["2"]

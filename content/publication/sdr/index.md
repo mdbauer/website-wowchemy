@@ -3,7 +3,7 @@ title: "The Rising Cost of Climate Change: Evidence from the Bond Market"
 date: 2023-09-13
 draft: false
 featured: true
-authors: ["Michael D. Bauer", "Glenn D. Rudebusch"]
+authors: ["admin", "Glenn D. Rudebusch"]
 publication_types: ["2"]
 
 # Publication name and optional abbreviated version.
@@ -24,8 +24,8 @@ links:
   url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/RVJAZF"
 - name: Code & Data
   url: "files/sdr_replication.zip"
-- name: r* estimates
+- name: r* Estimates
   url: "files/sdr/rstar.csv"
-- name: SDR estimates
+- name: SDR Estimates
   url: "files/sdr/sdrs.csv"
 ---

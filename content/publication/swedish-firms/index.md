@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Prices and Monetary Policy: The Role of Financial Constraints"
-authors: ["Michael Bauer", "Alexander Czarnota", "Mathias Klein"]
+authors: ["admin", "Alexander Czarnota", "Mathias Klein"]
 date: 2026-07-11
 featured: true
 publication_types: ["3"]

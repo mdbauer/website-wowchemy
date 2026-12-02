@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Green Stocks and Monetary Policy Shocks: Evidence from Europe"
-authors: ["Michael D. Bauer", "Eric A. Offner", "Glenn D. Rudebusch"]
+authors: ["admin", "Eric A. Offner", "Glenn D. Rudebusch"]
 date: 2025-07-15
 featured: true
 publication_types: ["2"]

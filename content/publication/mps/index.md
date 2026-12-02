@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "A Reassessment of Monetary Policy Surprises and High-Frequency Identification"
-authors: ["Michael D. Bauer", "Eric T. Swanson"]
+authors: ["admin", "Eric T. Swanson"]
 date: 2023-05-22
 featured: true
 publication_types: ["2"]

@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Climate policy curves highlight key mitigation choices"
-authors: ["Martin C. Hänsel", "Michael D. Bauer", "Moritz A. Drupp", "Gernot Wagner", "Glenn D. Rudebusch"]
+authors: ["Martin C. Hänsel", "admin", "Moritz A. Drupp", "Gernot Wagner", "Glenn D. Rudebusch"]
 date: 2024-09-16
 featured: false
 publication_types: ["2"]
@@ -16,9 +16,9 @@ abstract: "The extent of future climate change is a policy choice. Using an inte
 links:
 - name: Article
   url: "https://www.tandfonline.com/doi/full/10.1080/14693062.2024.2392744"
-- name: Working Paper PDF
+- name: Working Paper
   url: "files/cpc.pdf"
-- name: "Brookings Working Paper"
+- name: "Brookings WP"
   url: "https://www.brookings.edu/research/climate-policy-curves/"
 ---
 

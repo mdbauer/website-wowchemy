@@ -5,7 +5,7 @@ draft = false
 featured = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Michael D. Bauer", "Glenn D. Rudebusch"]
+authors = ["admin", "Glenn D. Rudebusch"]
 
 # Publication type.
 publication_types = ["2"]

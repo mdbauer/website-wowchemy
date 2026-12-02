@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Interest Rates Under Falling Stars"
-authors: ["Michael D. Bauer", "Glenn D. Rudebusch"]
+authors: ["admin", "Glenn D. Rudebusch"]
 date: 2020-05-27
 featured: true
 publication_types: ["2"]
@@ -21,7 +21,7 @@ links:
   url: "https://www.aeaweb.org/articles?id=10.1257/aer.20171822"
 - name: FRBSF WP
   url: "https://www.frbsf.org/economic-research/files/wp2017-16.pdf"
-- name: Replication Package
+- name: Code & Data
   url: https://www.openicpsr.org/openicpsr/project/115622/version/V1/view
 - name: Online Appendix
   url: https://www.aeaweb.org/content/file?id=11908

@@ -1,6 +1,6 @@
 ---
 title: "Restrictions on Risk Prices in Dynamic Term Structure Models"
-authors: ["Michael D. Bauer"]
+authors: ["admin"]
 date: 2018-04-22
 publication_types: ["2"]
 

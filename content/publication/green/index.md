@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Where is the Carbon Premium? Global Performance of Green and Brown Stocks"
-authors: ["Michael D. Bauer", "Daniel Huber", "Glenn D. Rudebusch", "Ole Wilms"]
+authors: ["admin", "Daniel Huber", "Glenn D. Rudebusch", "Ole Wilms"]
 date: 2022-12-31
 featured: true
 publication_types: ["2"]
@@ -16,6 +16,8 @@ abstract: 'The relative equity pricing of more climate-friendly ("green") versus
 links:
 - name: Article
   url: "https://www.sciencedirect.com/science/article/pii/S2949728023000020"
+- name: PDF
+  url: "files/green.pdf"
 - name: Brookings WP
   url: "https://www.brookings.edu/research/where-is-the-carbon-premium-global-performance-of-green-and-brown-stocks/"
 ---

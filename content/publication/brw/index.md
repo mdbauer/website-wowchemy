@@ -4,7 +4,7 @@ date = 2012-07-01
 draft = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Michael D. Bauer", "Glenn D. Rudebusch", "Jing Cynthia Wu"]
+authors = ["admin", "Glenn D. Rudebusch", "Jing Cynthia Wu"]
 
 publication_types = ["2"]
 

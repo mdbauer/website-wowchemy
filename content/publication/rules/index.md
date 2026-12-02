@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Perceptions about Monetary Policy"
-authors: ["Michael D. Bauer", "Carolin E. Pflueger", "Adi Sunderam"]
+authors: ["admin", "Carolin E. Pflueger", "Adi Sunderam"]
 date: 2024-06-18
 featured: false
 publication_types: ["2"]
@@ -21,7 +21,7 @@ links:
   url: "files/bps_rules.pdf"
 - name: FRBSF WP
   url: "https://www.frbsf.org/research-and-insights/publications/working-papers/2023/10/perceptions-about-monetary-policy/"
-- name: CEPR Discussion Paper
+- name: CEPR DP
   url: "https://cepr.org/publications/dp17758"
 - name: Code & Data
   url: "files/bps_replication_package.zip"

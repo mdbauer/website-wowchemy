@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Interest Rate Skewness and Biased Beliefs"
-authors: ["Michael D. Bauer", "Mikhail Chernov"]
+authors: ["admin", "Mikhail Chernov"]
 date: 2024-02-01
 featured: true
 publication_types: ["2"]

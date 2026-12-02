@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Changing Perceptions and Post-Pandemic Monetary Policy"
-authors: ["Michael D. Bauer", "Carolin E. Pflueger", "Adi Sunderam"]
+authors: ["admin", "Carolin E. Pflueger", "Adi Sunderam"]
 date: 2024-08-01
 featured: true
 publication_types: ["2"]

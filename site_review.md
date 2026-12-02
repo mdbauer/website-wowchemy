@@ -4,33 +4,14 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 
 ## Correctness
 
-- **Publication dates use the working-paper dates, so lists sort wrongly.**
-  - `green-pledges/index.md:6`: 2026-03-12 → published in RFS 39(9), Sept 2026.
-  - `carbon-pricing/index.md:6`: 2026-03-30 → online Aug 2026 (CV). Not yet in an issue; consider "*The Econometrics Journal*, forthcoming". Add volume and pages to `cite.bib` once assigned.
-  - `ira/index.md:6`: 2026-05-01 vs CV April 2026; pick one. `cite.bib` lacks `series = {Advances in Econometrics}`, `volume = {47A}`, and pages. The FRBSF WP URL (line 32) redirects; update it.
-- **Abstract rendering bug:** `monetary-policy-uncertainty/index.md:13` shows LaTeX quotes ``` ``FOMC uncertainty cycle'' ``` literally. Use “FOMC uncertainty cycle,” and add the missing comma.
-- **Abstract typos:**
-  - `bauer-neely:17`: "large scale" → "large-scale".
-  - `risk-prices-dtsm:12`: "Data … calls for" → "call for"; stray hyphen in "the risk-pricing".
-  - `mps:15`: single quotes vs double quotes elsewhere.
-- **Bio (`authors/admin/_index.md`):**
-  - Line 59: "RePeC" → "RePEc".
-  - Line 57: "Fed Website" link redirects to `https://www.frbsf.org/our-people/economists/michael-bauer/`.
-  - Line 34: spell out "Quant." → "Quantitative".
+- **Publication metadata:**
+  - `carbon-pricing`: not yet in an issue; consider "*The Econometrics Journal*, forthcoming". Add volume and pages to `cite.bib` once assigned.
+  - `ira/index.md:6`: 2026-05-01 (matches `cite.bib`) vs CV April 2026; pick one. `cite.bib` still lacks pages. The FRBSF WP URL (line 32) redirects; update it.
 - **Kansas City Fed Jackson Hole link** (`rules-jackson-hole/index.md:31`, also in the CV) timed out from here; check in a browser.
 
 ## Consistency
 
-- **Author name forms:**
-  - "Michael Bauer" appears on carbon-pricing, fed-mps, framework-uncertainty, ira, risk-appetite, and swedish-firms; elsewhere it's "Michael D. Bauer".
-  - Replace your name with `admin` in each `authors:` list. That bolds your name (`highlight_name`) and merges your two author pages.
-  - Coauthors vary too: Rudebusch, Offner.
-- **Link labels:**
-  - "Code and Data" (monetary-policy-uncertainty) and "Replication Package" (falling-stars, sdr) → "Code & Data".
-  - "CEPR Discussion Paper" (rules) → "CEPR DP".
-  - cpc: "Working Paper PDF" → "Working Paper", "Brookings Working Paper" → "Brookings WP".
-  - Capitalize "Carbon policy surprises" (carbon-pricing) and "r\* estimates" / "SDR estimates" (sdr).
-  - Align "SSRN WP" (green-pledges) with the CLAUDE.md convention.
+- **Link labels:** align "SSRN WP" (green-pledges) with the CLAUDE.md convention ("SSRN Working Paper"), or update CLAUDE.md. sdr keeps "Replication Package" (Dataverse) next to "Code & Data" (zip) on purpose.
 - **`publication:` field:**
   - risk-appetite and swedish-firms say "Working Paper" → "FRBSF Working Paper".
   - fed-mps: "FRBSF Working Paper; revise and resubmit at *Journal of Monetary Economics*".
@@ -45,10 +26,7 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 ## Content gaps
 
 - **Teaching:** the CV lists the SoFiE 2023 Summer School ("Monetary Policy and the Yield Curve", with Rudebusch) and "Topics in Macro-Finance" (Hamburg, Summer 2023). Neither is on `teaching.md`.
-- **Orphaned files to link:**
-  - `green.pdf` → PDF link on `green/index.md`.
-  - `PhD239C_Syllabus_Part2_Fall2018.pdf` → 2018 syllabus on `teaching.md`.
-  - `trends.pdf` (Falling Stars 2019 version): link or delete.
+- **Orphaned file:** `trends.pdf` (Falling Stars 2019 version): link or delete.
 - **Orphaned files to delete** (duplicates or superseded):
   - `risk.pdf`, `risk_appendix.pdf` (= `bbm_appendix.pdf`), `jh_bps_conference_draft.pdf` (= `bps_jackson_hole_draft.pdf`).
   - `trends_replication.zip`, `br_trends_online_appendix.pdf`, `bauer_rudebusch_falling_stars_data.csv`.

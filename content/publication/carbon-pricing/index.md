@@ -2,8 +2,8 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Carbon Pricing and Inflation Expectations"
-authors: ["Michael Bauer", "Diego Känzig", "Glenn Rudebusch"]
-date: 2026-03-30
+authors: ["admin", "Diego Känzig", "Glenn D. Rudebusch"]
+date: 2026-08-01
 featured: true
 publication_types: ["2"]
 
@@ -18,7 +18,7 @@ links:
   url: "https://doi.org/10.1093/ectj/utag023"
 - name: "PDF"
   url: "/files/bkr_carbon_pricing.pdf"
-- name: "Carbon policy surprises"
+- name: "Carbon Policy Surprises"
   url: "https://github.com/dkaenzig/carbon-policy-surprises-update"
 - name: "Brookings WP"
   url: "https://www.brookings.edu/articles/carbon-pricing-and-inflation-expectations/"

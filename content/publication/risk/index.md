@@ -1,6 +1,6 @@
 ---
 title: "Risk Appetite and the Risk-Taking Channel of Monetary Policy"
-authors: ["Michael D. Bauer", "Ben S. Bernanke", "Eric Milstein"]
+authors: ["admin", "Ben S. Bernanke", "Eric Milstein"]
 date: 2023-02-06
 featured: true
 publication_types: ["2"]

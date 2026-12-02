@@ -2,8 +2,8 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Corporate Green Pledges"
-authors: ["Michael D. Bauer", "Daniel Huber", "Eric A. Offner", "Ole Wilms"]
-date: 2026-03-12
+authors: ["admin", "Daniel Huber", "Eric A. Offner", "Ole Wilms"]
+date: 2026-09-01
 featured: true
 publication_types: ["2"]
 

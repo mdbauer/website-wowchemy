@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Accounting for Uncertainty and Risks in Monetary Policy"
-authors: ["Michael Bauer", "Travis Berge", "Giuseppe Fiori", "Francesca Loria", "Molin Zhong"]
+authors: ["admin", "Travis Berge", "Giuseppe Fiori", "Francesca Loria", "Molin Zhong"]
 date: 2025-08-22
 featured: true
 publication_types: ["3"]

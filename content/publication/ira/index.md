@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "The Effect of U.S. Climate Policy on Financial Markets: An Event Study of the Inflation Reduction Act"
-authors: ["Michael Bauer", "Eric Offner", "Glenn Rudebusch"]
+authors: ["admin", "Eric A. Offner", "Glenn D. Rudebusch"]
 date: 2026-05-01
 featured: true
 publication_types: ["2"]

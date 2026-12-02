@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Financial Market Effects of FOMC Communication: Evidence from a New Event-Study Database"
-authors: ["Miguel Acosta", "Andrea Ajello", "Michael Bauer", "Francesca Loria", "Silvia Miranda-Agrippino"]
+authors: ["Miguel Acosta", "Andrea Ajello", "admin", "Francesca Loria", "Silvia Miranda-Agrippino"]
 date: 2026-08-27
 featured: true
 publication_types: ["3"]

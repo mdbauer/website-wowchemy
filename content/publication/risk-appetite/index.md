@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "Risk Appetite and Monetary Transmission"
-authors: ["Michael Bauer", "Maik Schmeling", "Andreas Schrimpf"]
+authors: ["admin", "Maik Schmeling", "Andreas Schrimpf"]
 date: 2026-09-18
 featured: true
 publication_types: ["3"]

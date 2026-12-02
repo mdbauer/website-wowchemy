@@ -16,7 +16,8 @@ Ph.D. course "Empirical Asset Pricing" at the [Haas School of
 Business](https://haas.berkeley.edu/). Martin's first half of the course focused on equity
 markets, predictability of stock returns, and cross-sectional asset pricing. My half of the course covered bond markets, the term structure of interest rates, and macro-finance linkages. We taught this course together in 2018 and 2025.
 
-{{< icon name="download" pack="fas" >}} [Download syllabus for 2025](/files/Syllabus_PHDBA239FC_Part_2.pdf)
+{{< icon name="download" pack="fas" >}} [Download syllabus for 2025](/files/Syllabus_PHDBA239FC_Part_2.pdf)  
+{{< icon name="download" pack="fas" >}} [Download syllabus for 2018](/files/PhD239C_Syllabus_Part2_Fall2018.pdf)
 
 ### Empirical Methods in Finance, MFE Course, UC Berkeley, Haas School of Business
 
