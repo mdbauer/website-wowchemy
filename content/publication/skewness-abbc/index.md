@@ -2,7 +2,7 @@
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
 title: "The Shape of Beliefs: Forecast Skewness and Treasury Bonds"
-authors: ["Adem Atmaz", "admin", "Andrea Buffa", "Mikhail Chernov"]
+authors: ["Adem Atmaz", "admin", "Andrea M. Buffa", "Mikhail Chernov"]
 date: 2026-12-02
 featured: true
 publication_types: ["3"]

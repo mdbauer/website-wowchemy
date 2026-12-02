@@ -20,7 +20,7 @@ links:
 - name: Article
   url: "https://www.aeaweb.org/articles?id=10.1257/aer.20171822"
 - name: FRBSF WP
-  url: "https://www.frbsf.org/economic-research/files/wp2017-16.pdf"
+  url: "https://www.frbsf.org/wp-content/uploads/wp2017-16.pdf"
 - name: Code & Data
   url: https://www.openicpsr.org/openicpsr/project/115622/version/V1/view
 - name: Online Appendix

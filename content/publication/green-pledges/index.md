@@ -22,7 +22,7 @@ links:
   url: "https://www.frbsf.org/research-and-insights/publications/working-papers/2024/12/corporate-green-pledges/"
 - name: CEPR DP
   url: "https://cepr.org/publications/dp19788"
-- name: SSRN WP
+- name: SSRN Working Paper
   url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5027881"
 ---
 

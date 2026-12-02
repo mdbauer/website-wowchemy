@@ -12,9 +12,9 @@ abstract: "A consensus has recently emerged that variables beyond the level, slo
 # Links
 links:
 - name: Article
-  url: "https://academic.oup.com/rfs/advance-article-abstract/doi/10.1093/rfs/hhx096/4210006"
+  url: "https://doi.org/10.1093/rfs/hhx096"
 - name: FRBSF WP
-  url: "https://www.frbsf.org/economic-research/files/wp2015-15.pdf"
+  url: "https://www.frbsf.org/wp-content/uploads/wp2015-15.pdf"
 - name: Code & Data
   url: "files/bauer_hamilton_robust_replication.zip"
 

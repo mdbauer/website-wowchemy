@@ -30,8 +30,8 @@ selected = false
 projects = []
 
 # Links (optional).
-links = [{name = "Article", url = "http://www.ijcb.org/journal/ijcb15q2a1.pdf"},
-{name = "FRBSF WP", url = "https://www.frbsf.org/economic-research/publications/working-papers/wp2014-09.pdf"}]
+links = [{name = "Article", url = "https://www.ijcb.org/journal/ijcb15q2a1.htm"},
+{name = "FRBSF WP", url = "https://www.frbsf.org/wp-content/uploads/wp2014-09.pdf"}]
 
 # Does this page contain LaTeX math? (true/false)
 math = false

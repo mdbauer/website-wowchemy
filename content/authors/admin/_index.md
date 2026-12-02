@@ -1,7 +1,7 @@
 ---
 title: Michael D. Bauer
 role: Vice President
-bio: My research areas are monetary economics, macro-finance, and climate finance.
+bio: My research areas are monetary economics, macro-finance, asset pricing, and climate finance.
 interests:
   - Monetary Economics
   - Macro-Finance
@@ -42,17 +42,17 @@ superuser: true
 highlight_name: true
 ---
 
-Welcome to my website! I am a research economist focusing on monetary economics, macro-finance and climate finance.
+Welcome to my website! I am a research economist focusing on monetary economics, macro-finance, asset pricing, and climate finance.
 
 - Vice President of Financial Research at the [Federal Reserve Bank of San Francisco](https://www.frbsf.org/)
 - Director of the [Center for Monetary Research](https://www.frbsf.org/about-us/economic-research/center-for-monetary-research/) at the SF Fed
 - Lecturer at [UC Berkeley, Haas School of Business](https://haas.berkeley.edu/)
-- Associate Editor at the Journal of Business & Economic Statistics, the Journal of Financial Econometrics, and the Journal of Monetary Economics
+- Associate Editor at the *Journal of Business & Economic Statistics*, the *Journal of Financial Econometrics*, and the *Journal of Monetary Economics*
 - Research Fellow at [CEPR](https://cepr.org/), [CESifo](https://www.cesifo.org/en), and the
 [IMFS](https://www.imfs-frankfurt.de/en)
 - Senior Research Fellow at the [University of Hamburg](https://www.uni-hamburg.de)
 
-My research studies the role of financial markets for the macroeconomy, monetary policy, and the green transition. I am particularly interested in the effects of monetary policy on the yield curve and asset prices---including monetary policy surprises, forward guidance, communication, quantitative easing, and risks to the outlook. I also work on climate economics and climate finance, including the pricing of climate risks.
+My research studies the role of financial markets in the macroeconomy, monetary policy, and the green transition. I am particularly interested in the effects of monetary policy on the yield curve and asset prices---including monetary policy surprises, forward guidance, communication, quantitative easing, and risks to the outlook. I also work on climate economics and climate finance, including the pricing of climate risks.
 
 [CV](/files/cv_mbauer.pdf) :small_blue_diamond: [Fed Website](https://www.frbsf.org/our-people/economists/michael-bauer/) :small_blue_diamond: 
 [Google Scholar](https://scholar.google.com/citations?user=axcAtmoAAAAJ) :small_blue_diamond:

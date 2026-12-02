@@ -25,8 +25,8 @@ image_preview = ""
 selected = false
 
 # Links (optional).
-links = [{name = "Article", url = "http://www.ijcb.org/journal/ijcb14q3a7.pdf"},
-{name = "FRBSF WP", url = "https://www.frbsf.org/economic-research/files/wp11-21bk.pdf"}]
+links = [{name = "Article", url = "https://www.ijcb.org/journal/ijcb14q3a7.htm"},
+{name = "FRBSF WP", url = "https://www.frbsf.org/wp-content/uploads/wp11-21bk.pdf"}]
 
 # Does this page contain LaTeX math? (true/false)
 math = false

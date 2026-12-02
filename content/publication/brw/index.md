@@ -9,7 +9,7 @@ authors = ["admin", "Glenn D. Rudebusch", "Jing Cynthia Wu"]
 publication_types = ["2"]
 
 # Publication name and optional abbreviated version.
-publication = "*Journal of Business and Economic Statistics*"
+publication = "*Journal of Business & Economic Statistics*"
 publication_short = ""
 
 # Abstract and optional shortened version.
@@ -23,9 +23,9 @@ image_preview = ""
 selected = false
 
 # Links (optional).
-links = [{name = "Article", url = "http://www.tandfonline.com/doi/abs/10.1080/07350015.2012.693855"},
-{name = "FRBSF WP", url = "https://www.frbsf.org/economic-research/publications/working-papers/wp11-12bk.pdf"},
-{name = "Online Appendix", url = "https://www.frbsf.org/economic-research/files/brw_appendix.pdf"},
+links = [{name = "Article", url = "https://doi.org/10.1080/07350015.2012.693855"},
+{name = "FRBSF WP", url = "https://www.frbsf.org/wp-content/uploads/wp11-12bk.pdf"},
+{name = "Online Appendix", url = "https://www.frbsf.org/wp-content/uploads/brw_appendix.pdf"},
 {name = "Code & Data", url = "/files/brw_replication.zip"}]
 
 # Does this page contain LaTeX math? (true/false)

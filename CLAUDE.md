@@ -50,15 +50,13 @@ config/_default/          # Site configuration
   menus.yaml              #   Navigation menu (Home, Research, Other Pubs, Teaching, CV, Contact)
   languages.yaml          #   Single-language (en-us)
 content/
-  home/                   #   Homepage widgets (about, news, currentwork, seminars, disclaimer)
-  publication/            #   ~25 research publications, each in its own folder
+  home/                   #   Homepage widgets (about, news, currentwork, data, seminars, disclaimer)
+  publication/            #   ~30 research publications, each in its own folder
   research/               #   Research page: widget_page with published/working paper/WIP sections
   authors/admin/          #   Author profile (name, bio, affiliations, education, social links)
   contact/                #   Contact page with Netlify form
   other-pubs.md           #   Non-peer-reviewed articles, blog posts, SF Fed Economic Letters
   teaching.md             #   Course listings with syllabus links
-  post/                   #   Blog posts (mostly unused)
-  slides/                 #   Reveal.js slides (example only)
 assets/scss/custom.scss   #   Minimal style overrides (container width, heading sizes, font weights)
 static/files/             #   PDFs, datasets (.csv, .xlsx), replication packages (.zip), syllabi
 data/                     #   page_sharer.toml, fonts/, themes/
@@ -93,9 +91,9 @@ Publication frontmatter fields:
 | 200 | disclaimer.md | blank | Views disclaimer |
 
 **Research page** (`content/research/`) is a `widget_page` with three sections:
-- `published.md` (weight 50): `pages` widget filtering `publication_type: "2"`, citation view
-- `workingpapers.md` (weight 20): `pages` widget filtering `publication_type: "3"`, citation view
-- `workinprogress.md` (weight 10): `blank` widget with manually listed projects
+- `workingpapers.md` (weight 10): `pages` widget filtering `publication_type: "3"`, citation view
+- `published.md` (weight 20): `pages` widget filtering `publication_type: "2"`, citation view
+- `workinprogress.md` (weight 30): `blank` widget with manually listed projects
 
 ### Navigation Menu
 

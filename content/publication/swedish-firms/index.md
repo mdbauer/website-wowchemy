@@ -8,7 +8,7 @@ featured: true
 publication_types: ["3"]
 
 # Publication name and optional abbreviated version.
-publication: "Working Paper"
+publication: "FRBSF Working Paper"
 
 # Abstract and optional shortened version.
 abstract: "Firm heterogeneity in financial constraints is a quantitatively important driver of how monetary policy transmits to inflation. Using detailed microdata on Swedish public and private firms, and high-frequency monetary policy surprises around Riksbank announcements, we document that smaller, financially constrained firms adjust prices significantly less than larger firms in response to changes in monetary policy. The muted price response of constrained firms materially dampens the aggregate PPI inflation response to monetary policy. Models of customer markets and financial frictions can explain our findings: because the external finance premium rises after a monetary contraction, constrained firms cut prices less to preserve cash flows, sacrificing future market share. In support of this explanation, we show that the heterogeneity in price responses is more pronounced when aggregate financial conditions are tight, and we provide additional evidence on heterogeneous sales, debt, marginal cost, and markup responses. We consider several alternative explanations, including differences in price stickiness, working capital, market power, and export exposure, but these cannot rationalize our main heterogeneity result."

@@ -26,6 +26,14 @@ I taught this course, originally created by Martin Lettau, in the [Master of Fin
 
 {{< icon name="download" pack="fas" >}} [Download syllabus](/files/MFE230E_Syllabus_S2024.pdf)
 
+### Monetary Policy and the Yield Curve, SoFiE Summer School, National Bank of Belgium
+
+Together with Glenn Rudebusch, I taught "Monetary Policy and the Yield Curve" at the 2023 SoFiE Summer School, hosted by the National Bank of Belgium in June 2023.
+
+### Topics in Macro-Finance, Ph.D. Seminar, University of Hamburg
+
+I taught the Ph.D. seminar "Topics in Macro-Finance" at the University of Hamburg in the summer semester 2023.
+
 ### Advanced Macroeconomics, M.Sc. Course, University of Hamburg
 
 I taught the course Advanced Macroeconomics, a core module of the M.Sc. in
@@ -33,9 +41,9 @@ Economics program at the University of Hamburg during three winter semesters, fr
 
 {{< icon name="download" pack="fas" >}} [Download syllabus](/files/macro_syllabus.pdf)
 
-### Empirical Asset Pricing, Ph.D. Course, Universität Hamburg
+### Empirical Asset Pricing, Ph.D. Course, University of Hamburg
 
-I offered this new Ph.D. course on empirical asset pricing at the University of Hamburg during the Summer semester 2021. 
+I offered this new Ph.D. course on empirical asset pricing at the University of Hamburg during the summer semester 2021. 
 
 {{< icon name="download" pack="fas" >}} [Download syllabus](/files/eap_hamburg_syllabus.pdf)
 

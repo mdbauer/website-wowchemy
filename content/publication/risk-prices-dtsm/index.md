@@ -5,7 +5,7 @@ date: 2018-04-22
 publication_types: ["2"]
 
 # Publication name and optional abbreviated version.
-publication: "*Journal of Business and Economic Statistics*"
+publication: "*Journal of Business & Economic Statistics*"
 publication_short: ""
 
 # Abstract and optional shortened version.
@@ -13,11 +13,11 @@ abstract: "Restrictions on the risk-pricing in dynamic term structure models (DT
 
 links:
 - name: Article
-  url: "http://amstat.tandfonline.com/eprint/nMMuIu76kXzDEXByKBVD/full#"
+  url: "https://doi.org/10.1080/07350015.2016.1164707"
 - name: FRBSF WP
-  url: "https://www.frbsf.org/economic-research/publications/working-papers/wp11-03bk.pdf"
+  url: "https://www.frbsf.org/wp-content/uploads/wp11-03bk.pdf"
 - name: Online Appendix
-  url: "https://www.frbsf.org/economic-research/files/rrp_appendix.pdf"
+  url: "https://www.frbsf.org/wp-content/uploads/rrp_appendix.pdf"
 - name: Code & Data
   url: "files/bauer_rrp_replication.zip"
 

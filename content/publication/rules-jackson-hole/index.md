@@ -8,7 +8,7 @@ featured: true
 publication_types: ["2"]
 
 # Publication name and optional abbreviated version.
-publication: "*Proceedings of 2024 Jackson Hole Economic Policy Symposium*"
+publication: "*Proceedings of the 2024 Jackson Hole Economic Policy Symposium*"
 publication_short: ""
 
 # Abstract and optional shortened version.

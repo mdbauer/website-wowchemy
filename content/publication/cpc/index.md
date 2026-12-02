@@ -1,7 +1,7 @@
 ---
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
-title: "Climate policy curves highlight key mitigation choices"
+title: "Climate Policy Curves Highlight Key Mitigation Choices"
 authors: ["Martin C. Hänsel", "admin", "Moritz A. Drupp", "Gernot Wagner", "Glenn D. Rudebusch"]
 date: 2024-09-16
 featured: false

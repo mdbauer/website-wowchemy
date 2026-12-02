@@ -8,7 +8,7 @@ featured: true
 publication_types: ["3"]
 
 # Publication name and optional abbreviated version.
-publication: "FEDS Paper"
+publication: "Finance and Economics Discussion Series"
 publication_short: ""
 
 # Abstract and optional shortened version.
