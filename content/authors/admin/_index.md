@@ -54,7 +54,7 @@ Welcome to my website! I am a research economist focusing on monetary economics,
 
 My research studies the role of financial markets for the macroeconomy, monetary policy, and the green transition. I am particularly interested in the effects of monetary policy on the yield curve and asset prices---including monetary policy surprises, forward guidance, communication, quantitative easing, and risks to the outlook. I also work on climate economics and climate finance, including the pricing of climate risks.
 
-[CV](files/cv_mbauer.pdf) :small_blue_diamond: [Fed Website](https://www.frbsf.org/economic-research/economists/michael-bauer/) :small_blue_diamond: 
+[CV](/files/cv_mbauer.pdf) :small_blue_diamond: [Fed Website](https://www.frbsf.org/economic-research/economists/michael-bauer/) :small_blue_diamond: 
 [Google Scholar](https://scholar.google.com/citations?user=axcAtmoAAAAJ) :small_blue_diamond:
 [RePeC](https://ideas.repec.org/f/pba824.html) :small_blue_diamond:
 [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1037079)

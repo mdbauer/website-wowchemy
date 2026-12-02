@@ -15,17 +15,17 @@ design:
   
 ---
 
-#### 3rd Annual Conference on Macro-Finance Research
+#### Call for Papers: 10th Conference on Fixed Income Markets
 
-The [3rd Annual Conference on Macro-Finance Research](https://www.frbsf.org/news-and-media/events/conferences/2026/10/conference-on-macro-finance-research-2026/) takes place at the San Francisco Fed on October 9, 2026. Sessions cover financial markets, banking and deposits, Treasury market resilience, and monetary policy. Jeremy Stein gives the academic keynote and Amir Yaron, Governor of the Bank of Israel, the policy keynote, and the program includes the Janet Yellen Award for Monetary Research. I organize the conference together with Thomas Mertens and Pascal Paul.
+The [10th Conference on Fixed Income Markets](https://fixed-income-conference.org/) takes place at the Federal Reserve Bank of Chicago on April 29–30, 2027. Jointly organized by the Bank of Canada, the Chicago Fed, and the San Francisco Fed, it brings together researchers working on bond markets, interest rates, and monetary policy. Keynote speakers are Hanno Lustig and Roberto Perli. **The submission deadline is December 15, 2026**; see the [call for papers](https://fixed-income-conference.org/call-for-papers.html) for details.
 
 #### New Working Paper on Risk Appetite
 
 [Risk Appetite and Monetary Transmission](/publication/risk-appetite), with Maik Schmeling and Andreas Schrimpf, constructs a new high-frequency measure of risk appetite shifts around FOMC announcements and uses it alongside conventional interest-rate surprises as an external instrument in proxy SVARs. Monetary transmission appears to work primarily through risk appetite and risk asset prices, and estimates based on interest-rate surprises alone miss most of these effects.
 
-#### SF Fed Economic Letter on Fed Communications
+#### New Working Paper on Financial Constraints and Prices
 
-Our *Economic Letter* on [Fed Communications and Inflation Expectations](https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/03/fed-communications-and-inflation-expectations/) documents the effects of FOMC policy surprises on TIPS breakeven inflation rates. Surprises from both FOMC statements and post-meeting press conferences have pronounced negative effects on these market-based inflation expectations, consistent with (i) conventional monetary transmission and (ii) signals about the Fed's policy reaction function. The analysis uses the USMPD data described below and builds on my paper with Acosta, Ajello, Loria and Miranda-Agrippino on [Financial Market Effects of FOMC Communication](/publication/fed-mps).
+[Prices and Monetary Policy: The Role of Financial Constraints](/publication/swedish-firms), with Alexander Czarnota and Mathias Klein of the Riksbank, uses microdata on Swedish firms and high-frequency Riksbank policy surprises. Smaller, financially constrained firms adjust prices significantly less than larger firms after a monetary policy change, which dampens the aggregate inflation response. Constrained firms cut prices less after a tightening to preserve cash flow, at the cost of future market share.
 
 #### U.S. Monetary Policy Event-Study Database
 

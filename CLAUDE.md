@@ -9,6 +9,7 @@ This is the **legacy** version of the website, using Wowchemy/Academic theme (v5
 ## Open Items
 
 - **Finish the migration**: update and finalize the new HugoBlox site (`~/Documents/website-hugoblox`) and complete the switch away from this legacy Wowchemy site.
+- **Site review items**: `site_review.md` lists unresolved findings from the Dec 2026 audit (dates, name normalization, link labels, old URLs, writing rewrites). Many also apply to the HugoBlox site.
 
 ## Build and Development Commands
 

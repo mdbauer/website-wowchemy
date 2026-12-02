@@ -16,23 +16,24 @@ appearance:
 site_type: Person
 local_business_type: ''
 org_name: ''
-description: ''
+description: ''  # unused in Wowchemy 5.7; see marketing.seo below
 twitter: ''
 
 # Contact (edit or remove options as required)
 
 email: michael.d.bauer@gmail.com
-phone: '+49-40-42838-5564'
+phone: ''
 address:
-  street: Von-Melle-Park 5
-  city: Hamburg
-  postcode: '20146'
-  country: Germany
-  country_code: DE
+  street: 101 Market St
+  city: San Francisco
+  region: CA
+  postcode: '94105'
+  country: United States
+  country_code: US
 coordinates:
-  latitude: '53.565411'
-  longitude: '9.984472'
-directions: 2nd floor, Office 2090
+  latitude: ''
+  longitude: ''
+directions: ''
 appointment_url: ''
 
 # Site header
@@ -125,14 +126,17 @@ map:
   api_key: ''
   zoom: 14
 marketing:
+  seo:
+    description: 'Michael D. Bauer, research economist at the Federal Reserve Bank of San Francisco. Monetary economics, macro-finance, asset pricing, and climate finance.'
+    twitter: 'michaelbauer_hh'
   google_analytics: ''
   google_tag_manager: ''
   google_site_verification: ''
   baidu_site_verification: ''
   baidu_tongji: ''
-cms:
-  branch: master
-  local_backend: false
 icon:
   pack:
     ai: true
+footer:
+  copyright:
+    notice: '© {year} Michael D. Bauer'

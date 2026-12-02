@@ -14,7 +14,7 @@ design:
 Together with [Martin Lettau](https://sites.google.com/view/martinlettau/home) I taught the 2nd year
 Ph.D. course "Empirical Asset Pricing" at the [Haas School of
 Business](https://haas.berkeley.edu/). Martin's first half of the course focused on equity
-markets, predictability of stock returns, and cross-sectional asset pricing. My half of the course covered bond markets, the term structure of interest rates, and macro-finance linkages. We taught this course together in 2019 and 2025.
+markets, predictability of stock returns, and cross-sectional asset pricing. My half of the course covered bond markets, the term structure of interest rates, and macro-finance linkages. We taught this course together in 2018 and 2025.
 
 {{< icon name="download" pack="fas" >}} [Download syllabus for 2025](/files/Syllabus_PHDBA239FC_Part_2.pdf)
 
@@ -27,7 +27,7 @@ I taught this course, originally created by Martin Lettau, in the [Master of Fin
 ### Advanced Macroeconomics, M.Sc. Course, University of Hamburg
 
 I taught the course Advanced Macroeconomics, a core module of the M.Sc. in
-Economics program at the University of Hamburg during three winter semesters from 2020 to 2022.
+Economics program at the University of Hamburg during three winter semesters, from 2020/21 to 2022/23.
 
 {{< icon name="download" pack="fas" >}} [Download syllabus](/files/macro_syllabus.pdf)
 
