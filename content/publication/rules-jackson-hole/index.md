@@ -29,6 +29,8 @@ links:
   url: "files/bps_jackson_hole_published.pdf"
 - name: Symposium Website
   url: "https://www.kansascityfed.org/research/jackson-hole-economic-symposium/jackson-hole-economic-policy-symposium-reassessing-the-effectiveness-and-transmission-of-monetary-policy/"
+- name: Updated Policy Perceptions
+  url: "https://www.frbsf.org/research-and-insights/data-and-indicators/perceptions-about-monetary-policy/"
 - name: Conference Draft
   url: "files/bps_jackson_hole_draft.pdf"
 - name: The Economist

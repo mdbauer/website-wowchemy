@@ -27,5 +27,7 @@ links:
   url: "files/bps_replication_package.zip"
 - name: Estimated Rules
   url: "files/bps_bluechip_rules.xlsx"
+- name: Updated Policy Perceptions
+  url: "https://www.frbsf.org/research-and-insights/data-and-indicators/perceptions-about-monetary-policy/"
 ---
 

@@ -53,7 +53,6 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
   - Line 55: "role of financial markets for" → "in"; consider mentioning risk appetite.
   - Associate editor line: italicize journal names.
 - **Homepage "Current Work"** duplicates the research page's "Work in Progress"; keep only the linked working papers plus a pointer to /research/.
-- **News:** the USMPD item (two paragraphs, repeats "high-frequency") and the CMR item (passive voice, tense mix) are long for a homepage.
 - **Seminars:** the Macro-Finance Workshop heading says "SF Fed", the link says "CMR"; "please refer to" → "More events:".
 - **Disclaimer:** use the standard wording "The views expressed on this website are my own and do not necessarily reflect those of…".
 - **Teaching:** "2nd year" → "second-year", "together" appears twice, missing comma; "University of Hamburg" vs "Universität Hamburg"; season capitalization.
@@ -67,7 +66,6 @@ From the design, writing, and up-to-date reviews of December 1, 2026. This file 
 ## Design (can wait for the HugoBlox migration)
 
 - **Research page order:** Work in Progress (weight 10) sits above Working Papers and Publications. Suggest Working Papers 10, Publications 20, WIP 30.
-- **Homepage tie:** about.md and news.md are both weight 20; the order holds only by tie-break. Set News to 25.
 - **Line length:** `custom.scss` sets `.container {max-width: 90%}`, which gives very long lines on wide screens. Use `min(90%, 1200px)`.
 - **Leftovers:**
   - "Published with Wowchemy" footer line.
